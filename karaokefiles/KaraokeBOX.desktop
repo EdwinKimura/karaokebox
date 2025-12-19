@@ -1,0 +1,10 @@
+[Desktop Entry]
+Encoding=UTF-8
+Name=KaraokeBOX
+Comment=Iniciar KaraokeBOX
+Type=Application
+Terminal=false
+Exec=python3 main.py
+Icon=/home/karaoke/Downloads/KaraokeBox/logokaraokebox.png
+StartupNotify=true
+Path=/home/karaoke/Downloads/KaraokeBox
